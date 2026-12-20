@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <!-- The logic under test has no UI dependencies, so the files are compiled straight into the test runner. -->
+  <ItemGroup>
+    <Compile Include="..\..\src\Store.cs" />
+    <Compile Include="..\..\src\TimeMath.cs" />
+    <Compile Include="..\..\src\NoteStore.cs" />
+  </ItemGroup>
+
+</Project>

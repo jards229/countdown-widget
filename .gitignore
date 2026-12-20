@@ -1,0 +1,22 @@
+# build output
+bin/
+obj/
+dist/
+*.old.exe
+
+# generated screenshots (curated ones live in docs/)
+shots/
+
+# user data and local files must never be committed
+countdowns.json
+countdowns.json.*
+sticky-note*.txt
+*.corrupt
+*.tmp
+
+# editors / OS
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
